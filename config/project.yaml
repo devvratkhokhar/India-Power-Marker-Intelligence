@@ -1,0 +1,12 @@
+project_timezone: Asia/Kolkata
+target:
+  name: dam_weighted_mcp_inr_per_mwh
+  frequency: daily
+  source: IEX DAM Market Snapshot
+  start_date: '2022-04-01'
+availability:
+  operational_default_lag_days: 2
+  dam_auction_close_ist: '12:00'
+sources:
+  iex_dam: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot
+  npp_dgr: https://npp.gov.in/dgrReports
